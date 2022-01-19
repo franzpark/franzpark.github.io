@@ -1,5 +1,5 @@
 ---
-layout:posts
+layout: posts
 title: The Difference between Weather and Climate
 categories: Science
 tags: [weather, climate]
