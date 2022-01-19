@@ -2,6 +2,7 @@
 layout: posts
 title: 중국어 공부법 - 쉐도잉과 에코리딩
 categories: Chinese
+tags: [중국어, 쉐도잉, 에코리딩]
 ---
 
 ### 1. 跟述法 (Shadowing)
