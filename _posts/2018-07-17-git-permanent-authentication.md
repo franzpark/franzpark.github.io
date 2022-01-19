@@ -1,7 +1,8 @@
 ---
-layout: posts
-title: 터미널에서 git 사용시 자동 로그인
+title: "터미널에서 git 사용시 자동 로그인"
+date: 2018-07-17
 categories: Dev
+tags: git
 ---
 
 Github 의 git repository를 clone 해서 개인컴퓨터에서 작업을 하고, push 나 pull을 할 때 마다 매번 아이디와 비번을 요구한다.

@@ -1,7 +1,8 @@
 ---
-layout: posts
-title: Ubuntu 18.04 LTS 텔레그램 한글입력 하는 법
+title: "Ubuntu 18.04 LTS 텔레그램 한글입력 하는 법"
+date: 2018-07-17
 categories: Dev
+tags: [Ubuntu, 텔레그램]
 ---
 
 우분투 18.04 LTS 를 설치하면 기본 입력기가 iBus 로 설정이 되어있다.

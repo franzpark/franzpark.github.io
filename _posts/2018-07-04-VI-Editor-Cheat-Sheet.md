@@ -1,12 +1,11 @@
 ---
-layout: posts
-title: VI Editor Cheat Sheet
+title: "VI Editor Cheat Sheet"
+date: 2018-07-04
 categories: Dev
+tags: VI
 ---
 
 ## VI Editor 명령어 시트
-
-
 
 주의사항:
 

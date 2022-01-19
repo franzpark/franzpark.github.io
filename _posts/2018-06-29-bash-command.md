@@ -1,10 +1,11 @@
 ---
-layout: posts
-title: bash 명령어
+title: "bash 명령어"
+date:2018-06-29
 categories: Dev
+tags: bash
 ---
 
-### bash 단축키
+## bash 단축키
 
 - Tab: 자동완성
 - Ctrl + C: 중단하기(SIGINT)

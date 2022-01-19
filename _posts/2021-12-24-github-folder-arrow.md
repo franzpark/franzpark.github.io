@@ -1,7 +1,8 @@
 ---
-layout: posts
-title: 깃허브 폴더에 화살표가 뜨는 경우 해결방법
+title: "깃허브 폴더에 화살표가 뜨는 경우 해결방법"
+date: 2021-12-24
 categories: Dev
+tags: github
 ---
 
 깃허브 폴더에 하얀 화살표와 함께 클릭이 안 되는 경우가 있습니다.

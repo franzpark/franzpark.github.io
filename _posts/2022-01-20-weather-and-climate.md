@@ -3,7 +3,7 @@ title: "The Difference between Weather and Climate"
 date: 2022-01-20
 categories: Science
 tags: [weather, climate]
-description: "Weather and climate are intertwined, yet their time spans and predictability differ. The following is a list of terms that can be used to describe them."
+excerpt: "Weather and climate are intertwined, yet their time spans and predictability differ. The following is a list of terms that can be used to describe them."
 ---
 
 ## Weather and Climate
