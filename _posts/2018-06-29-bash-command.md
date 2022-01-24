@@ -1,6 +1,6 @@
 ---
 title: "bash 명령어"
-date:2018-06-29
+date: 2018-06-29
 categories: Dev
 tags: bash
 ---
