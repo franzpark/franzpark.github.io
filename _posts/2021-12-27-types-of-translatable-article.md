@@ -1,7 +1,7 @@
 ---
 title: 번역사가 번역하는 작업물의 종류
 date: 2021-12-27
-categories: 번역
+categories: Translation
 tags: 번역 번역물 작업물
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: 번역 에이전시는 어떤 번역사를 선호할까?
 date: 2021-12-25
-categories: 번역
+categories: Translation
 tags: 번역 번역에이전시 번역사
 ---
 

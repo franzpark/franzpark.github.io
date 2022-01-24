@@ -1,7 +1,7 @@
 ---
 title: MTPE와 번역사
 date: 2021-12-27
-categories: 번역
+categories: Translation
 tags: 번역 번역사 MTPE
 ---
 

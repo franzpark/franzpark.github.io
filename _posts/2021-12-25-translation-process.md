@@ -1,7 +1,7 @@
 ---
 title: 기술번역 프로세스 3단계
 date: 2021-12-25
-categories: 번역
+categories: Translation
 tags: 번역 기술번역 TEP 프로세스
 ---
 

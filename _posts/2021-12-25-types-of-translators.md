@@ -1,7 +1,7 @@
 ---
 title: 번역사의 유형
 date: 2021-12-25
-categories: 번역
+categories: Translation
 tags: 번역 번역사 유형
 ---
 

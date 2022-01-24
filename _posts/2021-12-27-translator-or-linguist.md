@@ -1,7 +1,7 @@
 ---
 title: 번역사(Translator)? 링귀스트(Linguist)?
 date: 2021-12-27
-categories: 번역
+categories: Translation
 tags: 번역사 링귀스트
 ---
 

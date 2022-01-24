@@ -1,7 +1,7 @@
 ---
 title: "글루코사민 효능 및 부작용"
 date: 2022-01-21
-categories: 건강정보
+categories: Health
 tags: 글루코사민
 ---
 

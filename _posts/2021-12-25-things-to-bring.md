@@ -1,7 +1,7 @@
 ---
 title: 번역에 필요한 준비물
 date: 2021-12-25
-categories: 번역
+categories: Translation
 tags: 번역 준비물 캣툴
 ---
 

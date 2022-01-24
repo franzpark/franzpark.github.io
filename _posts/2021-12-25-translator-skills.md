@@ -1,7 +1,7 @@
 ---
 title: 번역사에게 필요한 4가지 기술
 date: 2021-12-25
-categories: 번역
+categories: Translation
 tags: 번역 번역사 기술번역 CEFR
 ---
 

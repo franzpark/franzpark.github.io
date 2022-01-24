@@ -1,7 +1,7 @@
 ---
 title: 번역사가 되는 방법
 date: 2021-12-24
-categories: 번역
+categories: Translation
 tags: 번역 번역사 기술번역
 ---
 

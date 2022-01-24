@@ -1,7 +1,7 @@
 ---
 title: 당신이 번역 테스트에서 계속 떨어지는 이유
 date: 2021-12-25
-categories: 번역
+categories: Translation
 tags: 번역 테스트
 ---
 
