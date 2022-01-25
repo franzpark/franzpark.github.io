@@ -1,11 +1,11 @@
 ---
-title: 번역사(Translator)? 링귀스트(Linguist)?
+title: 번역가(Translator)? 링귀스트(Linguist)?
 date: 2021-12-27
 categories: Translation
-tags: 번역사 링귀스트
+tags: 번역가 링귀스트
 ---
 
-번역사의 업무 영역에는 순수한 번역만이 포함되는 것은 아닙니다.
+번역가의 업무 영역에는 순수한 번역만이 포함되는 것은 아닙니다.
 
 보통 **linguistic tasks**라고 하는 언어와 밀접한 관련이 있는 작업 또한 수행하게 되는데 국내에서는 이런 작업을 하는 사람에 대한 명칭이 따로 없지만 해외에서는 보통 링귀스트(linguist)라고 표현하며 번역 또한 링귀스트 업무의 하위 영역입니다.
 
