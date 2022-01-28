@@ -1,7 +1,7 @@
 ---
 title: 프로 번역가들이 따르는 5단계 프로세스
 date: 2022-01-28 10:58:58
-categories: translation
+categories: Translation
 tags: 번역프로세스
 ---
 
