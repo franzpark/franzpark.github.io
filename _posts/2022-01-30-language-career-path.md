@@ -1,6 +1,6 @@
 ---
 title: 어학 관련학과 졸업 후 선택 가능한 진로
-date: 2022-01-30 19:44:44
+date: 2022-01-30
 categories: BizEcon
 tags: 어학전공
 ---
