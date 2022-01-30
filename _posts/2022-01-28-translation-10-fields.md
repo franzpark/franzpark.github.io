@@ -1,6 +1,6 @@
 ---
 title: 전문 지식이 필요한 번역 분야 10가지
-date: 2022-01-28 20:12:12
+date: 2022-01-28
 categories: Translation
 tags: [번역분야, 전문지식]
 ---
