@@ -20,7 +20,7 @@ title                    : "미시적 순간"
 title_separator          : "-"
 subtitle                 : "당신을 사로잡는 찰나의 시간" # site tagline that appears below site title in masthead
 name                     : "Mandarin"
-description              : "경제, 경영, 영어, 번역, 건강 관련 정보를 제공합니다."
+description              : "경제경영, 외국어, 번역 관련 이야기를 나누는 공간입니다."
 url                      : "https://franzpark.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "franzpark/franzpark.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
