@@ -30,7 +30,7 @@ wǒ xiǎngyào po zhè zhāng zhàopiàn.
 이 사진 (SNS에) 올리고 싶어.
 
 欸，看一下這篇文，超有梗的！
-ǎi, kàn yíxià zhè piān wén, chāo yǒu gěng de!
+èi, kàn yíxià zhè piān wén, chāo yǒu gěng de!
 야, 이 게시물 봐봐. 진짜 웃겨!
 
 ## 3. 喬[qiáo]
