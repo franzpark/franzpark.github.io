@@ -59,7 +59,7 @@ tā zuótiān wǎnshang dōu zài shuǎfèi.
 A + 很白目。
 A는 정말 센스없어.
 
-他想次一看到我就說我變胖了！
+他上次一看到我就說我變胖了！
 tā xiǎng cì yí kàndào wǒ jiù shuō wǒ biàn pàng le!
 그가 저번에 날 봤을 때 내가 뚱뚱해졌다고 했어!
 
