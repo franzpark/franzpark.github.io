@@ -10,26 +10,26 @@ tags: [Trados, 트라도스]
 ## RWS 트라도스 스튜디오 설정 구성법
 이 글은 Trados Studio 2021 버전을 기반으로 하지만 이전 버전에서도 적용이 가능합니다.
 
-1. 먼저 Trados Studio를 열고, **File -> Options**를 선택합니다.
+1 먼저 Trados Studio를 열고, **File -> Options**를 선택합니다.
 
-2. 창이 열리면 **Editor**를 선택하고 다음과 같이 매개 변수를 설정합니다.
+2 창이 열리면 **Editor**를 선택하고 다음과 같이 매개 변수를 설정합니다.
 
 ![트라도스-설정-1](/assets/images/trados-settings-1.png)
 
-3. **Editor -> Automation**을 선택하고 다음과 같이 매개 변수를 설정합니다.
+3 **Editor -> Automation**을 선택하고 다음과 같이 매개 변수를 설정합니다.
 
 ![트라도스-설정-2](/assets/images/trados-settings-2.png)
 
-4. **Editor -> Auto-propagation**을 선택하고 다음과 같이 매개 변수를 설정합니다.
+4 **Editor -> Auto-propagation**을 선택하고 다음과 같이 매개 변수를 설정합니다.
 
 ![트라도스-설정-3](/assets/images/trados-settings-3.png)
 
-5. **AutoSuggest**를 선택하고 **Case sensitive check** 확인란이 선택되어 있는지 확인합니다.
+5 **AutoSuggest**를 선택하고 **Case sensitive check** 확인란이 선택되어 있는지 확인합니다.
 
 ![트라도스-설정-4](/assets/images/trados-settings-4.png)
 
-6. **Verification -> Tag Verifier -> Common**을 선택하고 다음과 같이 매개 변수를 설정합니다.
+6 **Verification -> Tag Verifier -> Common**을 선택하고 다음과 같이 매개 변수를 설정합니다.
 
 ![트라도스-설정-5](/assets/images/trados-settings-5.png)
 
-7. **Verification -> Terminology -> Verification Settings**를 선택하고 적절한 용어집을 지정합니다(해당하는 경우).
+7 **Verification -> Terminology -> Verification Settings**를 선택하고 적절한 용어집을 지정합니다(해당하는 경우).
