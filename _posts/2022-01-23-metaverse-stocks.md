@@ -19,14 +19,14 @@ tags: [메타버스, 미국주식]
 
 <!-- TradingView Widget BEGIN -->
 <div class="tradingview-widget-container">
-  <div id="tradingview_15ce6"></div>
+  <div id="tradingview_3ee6e"></div>
   <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NASDAQ-AMZN/" rel="noopener" target="_blank"><span class="blue-text">AMZN Chart</span></a> by TradingView</div>
   <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
   <script type="text/javascript">
   new TradingView.widget(
   {
-  "width": 700,
-  "height": 550,
+  "width": 600,
+  "height": 450,
   "symbol": "NASDAQ:AMZN",
   "interval": "D",
   "timezone": "Asia/Seoul",
@@ -35,8 +35,7 @@ tags: [메타버스, 미국주식]
   "locale": "en",
   "toolbar_bg": "#f1f3f6",
   "enable_publishing": false,
-  "details": true,
-  "container_id": "tradingview_15ce6"
+  "container_id": "tradingview_3ee6e"
 }
   );
   </script>
@@ -51,14 +50,14 @@ tags: [메타버스, 미국주식]
 
 <!-- TradingView Widget BEGIN -->
 <div class="tradingview-widget-container">
-  <div id="tradingview_c0e2b"></div>
+  <div id="tradingview_2aef8"></div>
   <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NASDAQ-META/" rel="noopener" target="_blank"><span class="blue-text">META Chart</span></a> by TradingView</div>
   <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
   <script type="text/javascript">
   new TradingView.widget(
   {
-  "width": 700,
-  "height": 550,
+  "width": 600,
+  "height": 450,
   "symbol": "NASDAQ:META",
   "interval": "D",
   "timezone": "Asia/Seoul",
@@ -67,8 +66,7 @@ tags: [메타버스, 미국주식]
   "locale": "en",
   "toolbar_bg": "#f1f3f6",
   "enable_publishing": false,
-  "details": true,
-  "container_id": "tradingview_c0e2b"
+  "container_id": "tradingview_2aef8"
 }
   );
   </script>
@@ -83,14 +81,14 @@ tags: [메타버스, 미국주식]
 
 <!-- TradingView Widget BEGIN -->
 <div class="tradingview-widget-container">
-  <div id="tradingview_e8782"></div>
+  <div id="tradingview_ed1c8"></div>
   <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NYSE-RBLX/" rel="noopener" target="_blank"><span class="blue-text">RBLX Chart</span></a> by TradingView</div>
   <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
   <script type="text/javascript">
   new TradingView.widget(
   {
-  "width": 700,
-  "height": 550,
+  "width": 600,
+  "height": 450,
   "symbol": "NYSE:RBLX",
   "interval": "D",
   "timezone": "Asia/Seoul",
@@ -99,8 +97,7 @@ tags: [메타버스, 미국주식]
   "locale": "en",
   "toolbar_bg": "#f1f3f6",
   "enable_publishing": false,
-  "details": true,
-  "container_id": "tradingview_e8782"
+  "container_id": "tradingview_ed1c8"
 }
   );
   </script>
@@ -115,14 +112,14 @@ tags: [메타버스, 미국주식]
 
 <!-- TradingView Widget BEGIN -->
 <div class="tradingview-widget-container">
-  <div id="tradingview_5fa1c"></div>
+  <div id="tradingview_7242e"></div>
   <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NASDAQ-MSFT/" rel="noopener" target="_blank"><span class="blue-text">MSFT Chart</span></a> by TradingView</div>
   <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
   <script type="text/javascript">
   new TradingView.widget(
   {
-  "width": 700,
-  "height": 550,
+  "width": 600,
+  "height": 450,
   "symbol": "NASDAQ:MSFT",
   "interval": "D",
   "timezone": "Asia/Seoul",
@@ -131,8 +128,7 @@ tags: [메타버스, 미국주식]
   "locale": "en",
   "toolbar_bg": "#f1f3f6",
   "enable_publishing": false,
-  "details": true,
-  "container_id": "tradingview_5fa1c"
+  "container_id": "tradingview_7242e"
 }
   );
   </script>
@@ -149,14 +145,14 @@ tags: [메타버스, 미국주식]
 
 <!-- TradingView Widget BEGIN -->
 <div class="tradingview-widget-container">
-  <div id="tradingview_8af48"></div>
+  <div id="tradingview_96467"></div>
   <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NASDAQ-NVDA/" rel="noopener" target="_blank"><span class="blue-text">NVDA Chart</span></a> by TradingView</div>
   <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
   <script type="text/javascript">
   new TradingView.widget(
   {
-  "width": 700,
-  "height": 550,
+  "width": 600,
+  "height": 450,
   "symbol": "NASDAQ:NVDA",
   "interval": "D",
   "timezone": "Asia/Seoul",
@@ -165,8 +161,7 @@ tags: [메타버스, 미국주식]
   "locale": "en",
   "toolbar_bg": "#f1f3f6",
   "enable_publishing": false,
-  "details": true,
-  "container_id": "tradingview_8af48"
+  "container_id": "tradingview_96467"
 }
   );
   </script>
@@ -183,14 +178,14 @@ tags: [메타버스, 미국주식]
 
 <!-- TradingView Widget BEGIN -->
 <div class="tradingview-widget-container">
-  <div id="tradingview_8eb5d"></div>
+  <div id="tradingview_566d9"></div>
   <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NYSE-U/" rel="noopener" target="_blank"><span class="blue-text">U Chart</span></a> by TradingView</div>
   <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
   <script type="text/javascript">
   new TradingView.widget(
   {
-  "width": 700,
-  "height": 550,
+  "width": 600,
+  "height": 450,
   "symbol": "NYSE:U",
   "interval": "D",
   "timezone": "Asia/Seoul",
@@ -199,8 +194,7 @@ tags: [메타버스, 미국주식]
   "locale": "en",
   "toolbar_bg": "#f1f3f6",
   "enable_publishing": false,
-  "details": true,
-  "container_id": "tradingview_8eb5d"
+  "container_id": "tradingview_566d9"
 }
   );
   </script>
@@ -217,14 +211,14 @@ tags: [메타버스, 미국주식]
 
 <!-- TradingView Widget BEGIN -->
 <div class="tradingview-widget-container">
-  <div id="tradingview_18c14"></div>
+  <div id="tradingview_81d43"></div>
   <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NASDAQ-ADSK/" rel="noopener" target="_blank"><span class="blue-text">ADSK Chart</span></a> by TradingView</div>
   <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
   <script type="text/javascript">
   new TradingView.widget(
   {
-  "width": 700,
-  "height": 550,
+  "width": 600,
+  "height": 450,
   "symbol": "NASDAQ:ADSK",
   "interval": "D",
   "timezone": "Asia/Seoul",
@@ -233,8 +227,7 @@ tags: [메타버스, 미국주식]
   "locale": "en",
   "toolbar_bg": "#f1f3f6",
   "enable_publishing": false,
-  "details": true,
-  "container_id": "tradingview_18c14"
+  "container_id": "tradingview_81d43"
 }
   );
   </script>
