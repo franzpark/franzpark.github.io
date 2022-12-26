@@ -25,7 +25,7 @@ url                      : "https://franzpark.github.io" # the base hostname & p
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "franzpark/franzpark.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
-logo                     : # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
+logo                     : "/assets/images/favicon.ico" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
 masthead_title           : # overrides the website title displayed in the masthead, use " " for no title
 # breadcrumbs            : # true, false (default)
 words_per_minute         : 200
@@ -94,9 +94,9 @@ social:
 
 # Analytics
 analytics:
-  provider               : "google" # false (default), "google", "google-universal", "google-gtag", "custom"
+  provider               : "google-gtag" # false (default), "google", "google-universal", "google-gtag", "custom"
   google:
-    tracking_id          : "UA-98477752-4"
+    tracking_id          : "G-6NJNK0MH8L"
     anonymize_ip         : # true, false (default)
 
 
@@ -104,8 +104,8 @@ analytics:
 author:
   name             : "Mandarin"
   avatar           : "assets/images/mandarin-orange.png" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "Minimalist."
-  location         : "Taipei, Taiwan"
+  bio              : "Minimalist"
+  location         : "New Taipei, Taiwan"
   email            : "taipei@kakao.com"
   links:
     - label: "Email"
