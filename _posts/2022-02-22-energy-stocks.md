@@ -13,15 +13,15 @@ tags: [에너지, 주식]
 
 ### 1. Exxon Mobil 엑슨 모빌 (NYSE: XOM)
 <!-- TradingView Widget BEGIN -->
-
 <div class="tradingview-widget-container">
-  <div id="tradingview_f4687"></div>
+  <div id="tradingview_21c94"></div>
   <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NYSE-XOM/" rel="noopener" target="_blank"><span class="blue-text">XOM stock chart</span></a> by TradingView</div>
   <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
   <script type="text/javascript">
   new TradingView.widget(
   {
-  "autosize": true,
+  "width": 600,
+  "height": 450,
   "symbol": "NYSE:XOM",
   "interval": "W",
   "timezone": "Asia/Seoul",
@@ -30,8 +30,7 @@ tags: [에너지, 주식]
   "locale": "en",
   "toolbar_bg": "#f1f3f6",
   "enable_publishing": false,
-  "allow_symbol_change": true,
-  "container_id": "tradingview_f4687"
+  "container_id": "tradingview_21c94"
 }
   );
   </script>
@@ -42,15 +41,15 @@ Exxon Mobil은 원유와 천연가스의 탐사, 생산, 판매를 하는 선도
 
 ### 2. Chevron 셰브론 (NYSE: CVX)
 <!-- TradingView Widget BEGIN -->
-
 <div class="tradingview-widget-container">
-  <div id="tradingview_22209"></div>
+  <div id="tradingview_72ecc"></div>
   <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NYSE-CVX/" rel="noopener" target="_blank"><span class="blue-text">CVX stock chart</span></a> by TradingView</div>
   <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
   <script type="text/javascript">
   new TradingView.widget(
   {
-  "autosize": true,
+  "width": 600,
+  "height": 450,
   "symbol": "NYSE:CVX",
   "interval": "W",
   "timezone": "Asia/Seoul",
@@ -59,8 +58,7 @@ Exxon Mobil은 원유와 천연가스의 탐사, 생산, 판매를 하는 선도
   "locale": "en",
   "toolbar_bg": "#f1f3f6",
   "enable_publishing": false,
-  "allow_symbol_change": true,
-  "container_id": "tradingview_22209"
+  "container_id": "tradingview_72ecc"
 }
   );
   </script>
@@ -76,13 +74,14 @@ Chevron Corporation은 자회사를 통해 전 세계적으로 에너지 및 화
 ### 3. Royal Dutch Shell 로열 더치 쉘 (NYSE: SHEL)
 <!-- TradingView Widget BEGIN -->
 <div class="tradingview-widget-container">
-  <div id="tradingview_ae201"></div>
+  <div id="tradingview_ece0f"></div>
   <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NYSE-SHEL/" rel="noopener" target="_blank"><span class="blue-text">SHEL chart</span></a> by TradingView</div>
   <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
   <script type="text/javascript">
   new TradingView.widget(
   {
-  "autosize": true,
+  "width": 600,
+  "height": 450,
   "symbol": "NYSE:SHEL",
   "interval": "W",
   "timezone": "Asia/Seoul",
@@ -91,28 +90,28 @@ Chevron Corporation은 자회사를 통해 전 세계적으로 에너지 및 화
   "locale": "en",
   "toolbar_bg": "#f1f3f6",
   "enable_publishing": false,
-  "allow_symbol_change": true,
-  "container_id": "tradingview_ae201"
+  "container_id": "tradingview_ece0f"
 }
   );
   </script>
 </div>
 <!-- TradingView Widget END -->
 
-기존 Royal Dutch Shell로 알려졌던 셸(Shell)은 네덜란드의 석유 및 가스 회사입니다. 이 회사는 타이트 암반, 셰일 및 석탄층과 같은 전통적인 유전과 공급원에서 석유와 가스를 탐사하고 생산합니다.
+기존 Royal Dutch Shell로 알려졌던 쉘(Shell)은 네덜란드의 석유 및 가스 회사입니다. 이 회사는 타이트 암반, 셰일 및 석탄층과 같은 전통적인 유전과 공급원에서 석유와 가스를 탐사하고 생산합니다.
 
 회사는 전 세계적으로 정유 및 석유화학 단지를 운영하고 있습니다. 셸의 제품 공급에는 윤활제, 아스팔트, 액화 석유 가스, 플라스틱, 코팅 및 세제의 원료와 같은 석유 화학 제품이 포함됩니다. 이 회사는 유럽, 아시아, 오세아니아, 아프리카, 북미 및 남미의 유통업체를 통해 직간접적으로 제품을 판매합니다.
 
 ### 4. BP (NYSE: BP)
 <!-- TradingView Widget BEGIN -->
 <div class="tradingview-widget-container">
-  <div id="tradingview_97902"></div>
+  <div id="tradingview_63403"></div>
   <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NYSE-BP/" rel="noopener" target="_blank"><span class="blue-text">BP chart</span></a> by TradingView</div>
   <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
   <script type="text/javascript">
   new TradingView.widget(
   {
-  "autosize": true,
+  "width": 600,
+  "height": 450,
   "symbol": "NYSE:BP",
   "interval": "W",
   "timezone": "Asia/Seoul",
@@ -121,8 +120,7 @@ Chevron Corporation은 자회사를 통해 전 세계적으로 에너지 및 화
   "locale": "en",
   "toolbar_bg": "#f1f3f6",
   "enable_publishing": false,
-  "allow_symbol_change": true,
-  "container_id": "tradingview_97902"
+  "container_id": "tradingview_63403"
 }
   );
   </script>
@@ -135,15 +133,15 @@ BBP Plc는 석유 및 가스 통합 회사로 운영되며, 업스트림, 다운
 
 ### 5. ConocoPhillips 코노코 필립스 (NYSE: COP)
 <!-- TradingView Widget BEGIN -->
-
 <div class="tradingview-widget-container">
-  <div id="tradingview_932f7"></div>
+  <div id="tradingview_cf50e"></div>
   <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NYSE-COP/" rel="noopener" target="_blank"><span class="blue-text">COP stock chart</span></a> by TradingView</div>
   <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
   <script type="text/javascript">
   new TradingView.widget(
   {
-  "autosize": true,
+  "width": 600,
+  "height": 450,
   "symbol": "NYSE:COP",
   "interval": "W",
   "timezone": "Asia/Seoul",
@@ -152,8 +150,7 @@ BBP Plc는 석유 및 가스 통합 회사로 운영되며, 업스트림, 다운
   "locale": "en",
   "toolbar_bg": "#f1f3f6",
   "enable_publishing": false,
-  "allow_symbol_change": true,
-  "container_id": "tradingview_932f7"
+  "container_id": "tradingview_cf50e"
 }
   );
   </script>
@@ -168,15 +165,15 @@ BBP Plc는 석유 및 가스 통합 회사로 운영되며, 업스트림, 다운
 
 ### 6. EOG Resources EOG 리소시스 (NYSE: EOG)
 <!-- TradingView Widget BEGIN -->
-
 <div class="tradingview-widget-container">
-  <div id="tradingview_3b880"></div>
+  <div id="tradingview_7269e"></div>
   <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NYSE-EOG/" rel="noopener" target="_blank"><span class="blue-text">EOG stock chart</span></a> by TradingView</div>
   <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
   <script type="text/javascript">
   new TradingView.widget(
   {
-  "autosize": true,
+  "width": 600,
+  "height": 450,
   "symbol": "NYSE:EOG",
   "interval": "W",
   "timezone": "Asia/Seoul",
@@ -185,8 +182,7 @@ BBP Plc는 석유 및 가스 통합 회사로 운영되며, 업스트림, 다운
   "locale": "en",
   "toolbar_bg": "#f1f3f6",
   "enable_publishing": false,
-  "allow_symbol_change": true,
-  "container_id": "tradingview_3b880"
+  "container_id": "tradingview_7269e"
 }
   );
   </script>
@@ -198,13 +194,14 @@ EOG Resources, Inc.는 자회사와 함께 원유, 천연가스 및 천연가스
 ### 7. Devon Energy 데본 에너지 (NYSE: DVN)
 <!-- TradingView Widget BEGIN -->
 <div class="tradingview-widget-container">
-  <div id="tradingview_c2994"></div>
+  <div id="tradingview_2ec17"></div>
   <div class="tradingview-widget-copyright"><a href="https://www.tradingview.com/symbols/NYSE-DVN/" rel="noopener" target="_blank"><span class="blue-text">DVN stock chart</span></a> by TradingView</div>
   <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
   <script type="text/javascript">
   new TradingView.widget(
   {
-  "autosize": true,
+  "width": 600,
+  "height": 450,
   "symbol": "NYSE:DVN",
   "interval": "W",
   "timezone": "Asia/Seoul",
@@ -213,8 +210,7 @@ EOG Resources, Inc.는 자회사와 함께 원유, 천연가스 및 천연가스
   "locale": "en",
   "toolbar_bg": "#f1f3f6",
   "enable_publishing": false,
-  "allow_symbol_change": true,
-  "container_id": "tradingview_c2994"
+  "container_id": "tradingview_2ec17"
 }
   );
   </script>
