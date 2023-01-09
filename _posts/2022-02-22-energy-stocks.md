@@ -1,6 +1,6 @@
 ---
 title: 에너지 관련주 미국주식 TOP 7 대장주
-date:2022-02-22
+date: 2022-02-22
 categories: BizEcon
 tags: [에너지, 주식]
 ---
