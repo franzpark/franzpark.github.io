@@ -1,5 +1,5 @@
 ---
-title: 망개나무 뿌리 7가지 효능 및 부작용 | 망개뿌리
+title: 망개나무 뿌리(망개뿌리) 7가지 효능 및 부작용
 date: 2022-02-19
 categories: Healthcare
 tags: [망개나무뿌리, 망개뿌리]
