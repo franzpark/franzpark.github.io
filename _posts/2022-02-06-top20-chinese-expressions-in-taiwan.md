@@ -1,7 +1,7 @@
 ---
 title: 대만에서 자주 사용하는 20가지 중국어 표현
 date: 2022-02-06
-categories: Chinese
+categories: Polyglot
 tags: [중국어표현, 대만중국어]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "중국어 공부법 - 쉐도잉과 에코리딩"
 date: 2020-01-19
-categories: Chinese
+categories: Polyglot
 tags: [중국어, 쉐도잉, 에코리딩]
 ---
 
