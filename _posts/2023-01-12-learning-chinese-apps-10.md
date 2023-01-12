@@ -43,7 +43,7 @@ Chinese Skill은 일련의 대화형 수업을 통해 중국어의 견고한 기
 
 ### 6. ChinesePod 중국어팟
 
-{% include video id="CYc5p8a5c" provider="youtube" %}
+{% include video id="NjCYc5p8a5c" provider="youtube" %}
 
 ChinesePod는 초급에서 고급 수준에 이르기까지 광범위한 오디오 및 비디오 수업을 제공하는 포괄적인 중국어 학습 플랫폼입니다. 이 앱은 듣기, 말하기, 이해 능력을 향상시키기 위해 고안되었으며, 수업은 다양한 주제와 일상 상황을 다룹니다. ChinesePod는 또한 여러분이 새로운 단어를 따라하고 배우는 데 도움이 되는 대본과 어휘 목록을 제공합니다.
 
