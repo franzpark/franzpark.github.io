@@ -1,10 +1,10 @@
 ---
 title: 쿠스쿠스 7가지 효능 및 부작용
 categories: Healthcare
-date: 2023-01-20T00:00:00
+date: 2023-01-20T01:00:00
 tags: [쿠스쿠스, couscous]
 header:
-  teaser: "https://source.unsplash.com/XL3UhgGNa8c/w=600"
+  teaser: "https://source.unsplash.com/XL3UhgGNa8c/600x300"
 ---
 
 쿠스쿠스 효능 및 부작용에 대해 탐구해보겠습니다. 이 게시글을 읽어주신 분들은 쿠스쿠스 효능 및 부작용을 알아두시는 데에 보탬이 될 것입니다. 쿠스쿠스 효능 및 부작용의 지식이 필요하시다면 끝까지 읽어주세요. 이제 밑에서 쿠스쿠스 효능 및 부작용을 알려드리겠습니다.
