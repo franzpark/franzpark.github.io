@@ -1,7 +1,7 @@
 ---
 title: 쿠스쿠스 7가지 효능 및 부작용
 categories: Healthcare
-date: 2023-01-20-T00:00:00
+date: 2023-01-20T00:00:00
 tags: [쿠스쿠스, couscous]
 header:
   teaser: "https://source.unsplash.com/XL3UhgGNa8c/w=600"
