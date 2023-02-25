@@ -1,6 +1,6 @@
 ---
-title: 유아/어린이 영어 습득에 도움이 되는 BBC Cbeebies 프로그램 TOP 7 추천
-date:2023-02-02T00:00:00
+title: 유아 및 어린이 영어 습득에 도움이 되는 BBC Cbeebies 프로그램 TOP 7 추천
+date: 2023-02-02T00:00:00
 categories: English
 tags: BBC, 영어, 영국영어
 ---
