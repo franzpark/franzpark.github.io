@@ -1,5 +1,5 @@
 ---
-title: 피부에 좋은 마유크림의 6가지 효능
+title: 피부에 좋은 마유크림의 6가지 효능 및 추천
 date: 2023-02-03T05:00:00
 categories: healthcare
 tags: 마유크림
@@ -39,7 +39,9 @@ tags: 마유크림
 
 ## 마유크림 추천
 
-https://link.coupang.com/a/Qu7o5
+<a href="https://link.coupang.com/a/Qu9le" target="_blank" referrerpolicy="unsafe-url"><img src="https://image6.coupangcdn.com/image/affiliate/banner/1e2e6fbe82a02bb2a7905724db50ffba@2x.jpg" alt="참존 마유 골든 컴플렉스 크림, 70ml, 2개" width="120" height="240"></a>
+
+"이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 
 마유 크림은 다양한 건강상의 효능이 있어 여러분의 스킨케어에 추가하면 좋습니다. 마유 크림의 보습 성분은 건조함을 예방하고 건강한 피부를 유지하는 데 도움이 되며, 항염증 성분은 다양한 피부 질환을 치료하는 데 도움이 될 수 있습니다.
 
