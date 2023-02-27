@@ -105,7 +105,7 @@ author:
   name             : "Mandarin"
   avatar           : "assets/images/mandarin-orange.png" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
   bio              : "Minimalist"
-  location         : "New Taipei, Taiwan"
+  location         : "Somewhere, Neverland"
   email            : "taipei@kakao.com"
   links:
     - label: "Email"
