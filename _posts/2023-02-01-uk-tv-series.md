@@ -21,7 +21,7 @@ tags: 영어, 영국영어
 
 ### 2. The Office UK "더 오피스 영국판"
 
-{% include video id="KbA_5cATgAU" provider="youtube" %}
+{% include video id="yE6vQ6YkWGA" provider="youtube" %}
 
 더 오피스(The Office)는 영국의 모큐멘터리 TV 시리즈로, 제지 회사 베르넘 호그의 슬라우 지점에서 일하는 직원들의 일상을 담고 있습니다. 리키 저베이스와 스티븐 머천트가 만든 이 프로그램은 다큐멘터리 형식에 어색한 유머와 웃음을 자아내는 순간이 특징입니다.
 
@@ -29,7 +29,7 @@ tags: 영어, 영국영어
 
 ### 3. Downton Abbey "다운튼 애비"
 
-{% include video id="Ot7xQPvRYUo" provider="youtube" %}
+{% include video id="FSiSMTaPT5A" provider="youtube" %}
 
 다운튼 애비는 20세기 초를 배경으로 귀족 크롤리 가문과 하인들의 삶을 다룬 영국 역사 드라마 TV 시리즈입니다. 휴 보네빌, 엘리자베스 맥거번, 매기 스미스 등 유명 영국 배우들이 출연하여 사회 변화, 사랑, 계급에 대한 주제를 탐구합니다. 이 드라마는 화려한 프로덕션 디자인, 탄탄한 각본, 재능 있는 앙상블 캐스팅으로 호평을 받았습니다.
 
