@@ -1,7 +1,7 @@
 ---
 title: 곡물 발효효소의 6가지 건강 효능
 date: 2023-02-03T07:00:00
-categories: healthcare
+categories: Healthcare
 tags: 곡물발효효소
 ---
 

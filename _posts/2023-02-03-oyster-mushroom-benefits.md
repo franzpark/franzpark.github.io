@@ -1,7 +1,7 @@
 ---
 title: 우리가 몰랐던 느타리 버섯의 7가지 놀라운 효능
 date: 2023-02-03T06:00:00
-categories: healthcare
+categories: Healthcare
 tags: 느타리버섯
 ---
 

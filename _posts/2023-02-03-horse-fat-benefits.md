@@ -1,7 +1,7 @@
 ---
 title: 피부에 좋은 마유크림의 6가지 효능
 date: 2023-02-03T05:00:00
-categories: healthcare
+categories: Healthcare
 tags: 마유크림
 ---
 
