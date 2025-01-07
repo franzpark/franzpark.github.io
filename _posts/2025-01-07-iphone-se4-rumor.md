@@ -1,7 +1,7 @@
 ---
 title: 아이폰 SE4 루머 총정리 - 출시일, 스펙, 가격까지 한눈에!
 date: 2025-01-07T01:07:35
-categories: IT
+categories: BizEcon
 tags: [아이폰SE4, 아이폰SE스펙]
 ---
 ## 아이폰 SE4 최신 루머 총정리
