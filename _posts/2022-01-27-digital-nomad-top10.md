@@ -1,4 +1,5 @@
 ---
+published: false
 title: 2022년 디지털 노마드 직업 TOP9
 date: 2022-01-27 14:23:00
 categories: BizEcon
