@@ -15,12 +15,12 @@
 minimal_mistakes_skin    : "default" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
 
 # Site Settings
-locale                   : "en-US"
+locale                   : "ko-KR"
 title                    : "미시적 순간"
 title_separator          : "-"
 subtitle                 : "당신을 사로잡는 찰나의 시간" # site tagline that appears below site title in masthead
 name                     : "Mandarin"
-description              : "경제경영, 외국어, 번역, 헬스케어 관련 이야기를 나누는 블로그입니다."
+description              : "AI, 번역, 언어 공부에 대한 이야기를 나누는 블로그입니다."
 url                      : "https://franzpark.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "franzpark/franzpark.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -29,6 +29,7 @@ logo                     : "/assets/images/favicon.ico" # path of logo image to 
 masthead_title           : # overrides the website title displayed in the masthead, use " " for no title
 # breadcrumbs            : # true, false (default)
 words_per_minute         : 200
+date_format              : "%Y년 %-m월 %-d일"
 comments:
   provider               : "disqus" # false (default), "disqus", "discourse", "facebook", "staticman", "staticman_v2", "utterances", "giscus", "custom"
   disqus:
@@ -138,7 +139,7 @@ footer:
       # url:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://franzpark.github.io"
+      # url:
     - label: "GitLab"
       icon: "fab fa-fw fa-gitlab"
       # url:
