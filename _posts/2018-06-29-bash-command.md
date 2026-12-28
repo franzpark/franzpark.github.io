@@ -1,6 +1,7 @@
 ---
 title: "bash 명령어"
 date: 2018-06-29
+last_modified_at: 2026-12-28
 categories: Dev
 tags: bash
 ---
@@ -35,11 +36,11 @@ tags: bash
 
   `exit`
 
-- 로컬 IP주소와 netmask 보기
+- 로컬 IP주소와 netmask 보기 (윈도우에서는 `ipconfig`)
 
-  `ipconfig`
+  `ip addr`
 
-- 현재 디렉토리의 숨겨지지 않은 파일과 서브폴더 목록 보기. -r은 recursive이고 -a는 숨긴 파일을 포함한다.
+- 현재 디렉토리의 숨겨지지 않은 파일과 서브폴더 목록 보기. -R은 하위 폴더까지, -a는 숨긴 파일까지 보여 준다. 소문자 -r은 역순 정렬이다.
 
   `ls`
 
@@ -53,13 +54,13 @@ tags: bash
 
 - 특정 디렉토리에 파일 옮기기
 
-  `mv fild dir`
+  `mv file dir`
 
 - file1을 file2로 이름바꾸기
 
   `mv file1 file2`
 
-- 사용자가 현재 실행하고 있는 프로세스 목록 보기. 유용한 옵션 많으니 ps -help 사용.
+- 사용자가 현재 실행하고 있는 프로세스 목록 보기. 유용한 옵션 많으니 `ps --help` 사용.
 
   `ps -Af`
 
@@ -103,7 +104,7 @@ tags: bash
 
   `tar zxvf archive`
 
-- 빈 파일 만들기. 단, 파일이 없어야 한다.
+- 빈 파일 만들기. 이미 있는 파일이면 내용은 그대로 두고 수정 시각만 바뀐다.
 
   `touch filename`
 
