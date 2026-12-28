@@ -1,11 +1,12 @@
 ---
 title: Language Lead란?
 date: 2021-12-27
+last_modified_at: 2026-12-28
 categories: Translation
 tags: 번역 LL
 ---
 
-이전 글에서 저는 글로벌 LSP의 Language Lead로 일한다고 말씀드렸습니다.
+번역 회사의 프로젝트에 참여하다 보면 Language Lead라는 포지션을 만나게 됩니다.
 
 그럼 Language Lead란 포지션은 무엇일까요?
 

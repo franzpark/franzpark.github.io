@@ -1,6 +1,7 @@
 ---
 title: 번역가가 되는 방법
 date: 2021-12-24
+last_modified_at: 2026-12-28
 categories: Translation
 tags: 번역 번역가 기술번역
 ---
@@ -9,7 +10,7 @@ tags: 번역 번역가 기술번역
 
 번역에 많은 관심을 가지고 이곳을 찾아주셔서 감사합니다.
 
-저는 글로벌 LSP에서 풀타임 Language Lead로 일하고 있습니다.
+저는 글로벌 LSP에서 Language Lead로 일하고 있습니다.
 
 앞으로 이곳에서 그동안의 제 경험을 통해 얻은 이야기와 노하우를 전해드리려고 합니다.
 

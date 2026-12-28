@@ -1,6 +1,7 @@
 ---
 title: 당신이 번역 테스트에서 계속 떨어지는 이유
 date: 2021-12-25
+last_modified_at: 2026-12-28
 categories: Translation
 tags: 번역 테스트
 ---
@@ -21,13 +22,14 @@ tags: 번역 테스트
 
 
 
-LQA 양식은 주로 5~6가지 카테고리로 나뉘어지며 이는 다음과 같습니다.
+LQA 양식은 회사마다 다르지만, 널리 쓰이는 [MQM](https://www.themqm.org/mqm-pillars/typology/) 기준으로는 다음과 같은 카테고리로 나뉩니다.
 * Accuracy
-* Fluency
-* Design
+* Linguistic conventions(예전 이름은 Fluency)
 * Terminology
 * Style
-* Verity
+* Locale conventions
+* Audience appropriateness(예전 이름은 Verity)
+* Design and markup
 
 각 카테고리별 세부 사항은 추후 다른 포스팅에서 자세히 알아보겠습니다.
 
