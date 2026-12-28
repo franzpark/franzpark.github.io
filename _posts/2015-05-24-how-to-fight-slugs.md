@@ -1,4 +1,5 @@
 ---
+published: false
 title: 민달팽이 퇴치법
 date: 2015-05-24
 categories: Lifestyle
