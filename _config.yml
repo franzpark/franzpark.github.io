@@ -18,14 +18,14 @@ minimal_mistakes_skin    : "default" # "air", "aqua", "contrast", "dark", "dirt"
 locale                   : "ko-KR"
 title                    : "미시적 순간"
 title_separator          : "-"
-subtitle                 : "당신을 사로잡는 찰나의 시간" # site tagline that appears below site title in masthead
-name                     : "Mandarin"
+subtitle                 : "AI, 번역, 언어 공부 이야기" # site tagline that appears below site title in masthead
+name                     : "FIFO"
 description              : "AI, 번역, 언어 공부에 대한 이야기를 나누는 블로그입니다."
 url                      : "https://franzpark.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "franzpark/franzpark.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
-logo                     : "/assets/images/favicon.ico" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
+logo                     : "/assets/images/fifo-logo.png" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
 masthead_title           : # overrides the website title displayed in the masthead, use " " for no title
 # breadcrumbs            : # true, false (default)
 words_per_minute         : 200
@@ -103,11 +103,11 @@ analytics:
 
 # Site Author
 author:
-  name             : "Mandarin"
-  avatar           : "assets/images/mandarin-orange.png" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
+  name             : "FIFO"
+  avatar           : "assets/images/fifo-profile.png" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
   bio              : "Minimalist"
   location         : "Somewhere, Neverland"
-  email            : "taipei@kakao.com"
+  email            : "ultrapace@proton.me"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
@@ -286,6 +286,7 @@ defaults:
       layout: single
       author_profile: true
       read_time: true
+      show_date: true
       comments: true
       share: true
       related: true
